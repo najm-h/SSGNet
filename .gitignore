@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache/
+outputs/
+data/
+figures/output/
+*.set
+*.fdt
+*.npz
+*.npy
+*.pt
+*.log
+step1_audit_recordings.csv
+step1_audit_metadata_files.txt
+step2_feature_summary.csv
+step2b_pd_headers.csv

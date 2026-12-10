@@ -1,0 +1,17 @@
+task,model,reference,n_folds,BA_diff,ci_low,ci_high,p_corrected_t,n_model_only,n_reference_only,p_mcnemar
+AD_HC,ssgnet_geometry,logreg,50,-0.035,-0.139,0.069,0.502,1,6,0.125
+AD_bvFTD_HC,ssgnet_geometry,logreg,50,-0.008,-0.16,0.143,0.913,10,10,1.0
+AD_PD_HC,ssgnet_geometry,logreg,50,-0.077,-0.195,0.042,0.201,4,16,0.012
+ADFTD_AD_HC,ssgnet_geometry,logreg,50,-0.065,-0.178,0.048,0.251,3,8,0.227
+ADFTD_AD_FTD_HC,ssgnet_geometry,logreg,50,-0.023,-0.129,0.083,0.668,8,13,0.383
+AD_HC,eeg_only,demo_only,50,-0.125,-0.28,0.029,0.109,6,15,0.078
+AD_HC,demo_plus_eegscore,demo_only,50,-0.01,-0.09,0.071,0.813,1,2,1.0
+ADFTD_AD_HC,eeg_only,demo_only,50,0.194,0.029,0.359,0.022,21,8,0.024
+ADFTD_AD_HC,demo_plus_eegscore,demo_only,50,0.174,0.034,0.313,0.016,17,6,0.035
+ADFTD_AD_FTD_HC,eeg_only,demo_only,50,0.116,-0.042,0.273,0.146,33,16,0.021
+ADFTD_AD_FTD_HC,demo_plus_eegscore,demo_only,50,0.132,0.004,0.26,0.044,22,8,0.016
+AD_HC,ssgnet_identity,logreg,50,-0.043,-0.17,0.084,0.498,4,6,0.754
+AD_bvFTD_HC,ssgnet_identity,logreg,50,-0.006,-0.146,0.134,0.931,9,9,1.0
+AD_PD_HC,ssgnet_identity,logreg,50,-0.085,-0.188,0.017,0.101,4,18,0.004
+ADFTD_AD_HC,ssgnet_identity,logreg,50,-0.07,-0.209,0.069,0.317,3,8,0.227
+ADFTD_AD_FTD_HC,ssgnet_identity,logreg,50,-0.052,-0.187,0.082,0.436,7,14,0.189

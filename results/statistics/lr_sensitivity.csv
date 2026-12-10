@@ -1,0 +1,13 @@
+task,graph,BA_default,BA_low_lr,median_best_epoch_low_lr
+AD_HC,identity,0.649,0.642,16.5
+AD_HC,geometry,0.657,0.642,11.0
+AD_HC,pearson,0.66,0.635,11.0
+AD_HC,wpli_alpha,0.658,0.645,9.5
+AD_bvFTD_HC,identity,0.431,0.435,15.5
+AD_bvFTD_HC,geometry,0.429,0.409,10.0
+AD_bvFTD_HC,pearson,0.423,0.418,10.0
+AD_bvFTD_HC,wpli_alpha,0.437,0.42,8.0
+AD_PD_HC,identity,0.447,0.432,17.0
+AD_PD_HC,geometry,0.454,0.456,9.0
+AD_PD_HC,pearson,0.447,0.449,9.0
+AD_PD_HC,wpli_alpha,0.459,0.457,8.0
