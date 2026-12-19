@@ -1,0 +1,16 @@
+task,pair,mean,min,max
+ADFTD_AD_FTD_HC,geometry-pearson,0.744,0.692,0.809
+ADFTD_AD_FTD_HC,geometry-wpli_alpha,0.272,0.217,0.325
+ADFTD_AD_FTD_HC,pearson-wpli_alpha,0.274,0.229,0.316
+ADFTD_AD_HC,geometry-pearson,0.761,0.692,0.848
+ADFTD_AD_HC,geometry-wpli_alpha,0.271,0.214,0.321
+ADFTD_AD_HC,pearson-wpli_alpha,0.274,0.214,0.347
+AD_HC,geometry-pearson,0.842,0.819,0.868
+AD_HC,geometry-wpli_alpha,0.033,0.027,0.042
+AD_HC,pearson-wpli_alpha,0.036,0.029,0.045
+AD_PD_HC,geometry-pearson,0.856,0.84,0.878
+AD_PD_HC,geometry-wpli_alpha,0.034,0.029,0.04
+AD_PD_HC,pearson-wpli_alpha,0.038,0.033,0.045
+AD_bvFTD_HC,geometry-pearson,0.843,0.828,0.861
+AD_bvFTD_HC,geometry-wpli_alpha,0.032,0.024,0.041
+AD_bvFTD_HC,pearson-wpli_alpha,0.036,0.029,0.047

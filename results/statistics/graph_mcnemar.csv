@@ -1,0 +1,16 @@
+task,model,n_model_only,n_reference_only,p_mcnemar
+AD_HC,ssgnet_geometry,1,4,0.375
+AD_HC,ssgnet_pearson,1,3,0.625
+AD_HC,ssgnet_wpli_alpha,1,3,0.625
+AD_bvFTD_HC,ssgnet_geometry,4,4,1.0
+AD_bvFTD_HC,ssgnet_pearson,4,4,1.0
+AD_bvFTD_HC,ssgnet_wpli_alpha,3,1,0.625
+AD_PD_HC,ssgnet_geometry,4,2,0.688
+AD_PD_HC,ssgnet_pearson,3,2,1.0
+AD_PD_HC,ssgnet_wpli_alpha,3,1,0.625
+ADFTD_AD_HC,ssgnet_geometry,1,1,1.0
+ADFTD_AD_HC,ssgnet_pearson,2,1,1.0
+ADFTD_AD_HC,ssgnet_wpli_alpha,3,1,0.625
+ADFTD_AD_FTD_HC,ssgnet_geometry,2,0,0.5
+ADFTD_AD_FTD_HC,ssgnet_pearson,2,0,0.5
+ADFTD_AD_FTD_HC,ssgnet_wpli_alpha,1,1,1.0

@@ -1,0 +1,16 @@
+task,model,BA_diff,ci_low,ci_high,p_corrected_t
+AD_HC,ssgnet_geometry,0.008,-0.071,0.087,0.837
+AD_HC,ssgnet_pearson,0.011,-0.069,0.091,0.78
+AD_HC,ssgnet_wpli_alpha,0.008,-0.075,0.091,0.846
+AD_bvFTD_HC,ssgnet_geometry,-0.002,-0.099,0.094,0.963
+AD_bvFTD_HC,ssgnet_pearson,-0.008,-0.106,0.09,0.868
+AD_bvFTD_HC,ssgnet_wpli_alpha,0.005,-0.089,0.098,0.919
+AD_PD_HC,ssgnet_geometry,0.009,-0.082,0.099,0.844
+AD_PD_HC,ssgnet_pearson,0.003,-0.082,0.087,0.951
+AD_PD_HC,ssgnet_wpli_alpha,0.014,-0.084,0.112,0.776
+ADFTD_AD_HC,ssgnet_geometry,0.005,-0.066,0.075,0.891
+ADFTD_AD_HC,ssgnet_pearson,0.01,-0.073,0.092,0.812
+ADFTD_AD_HC,ssgnet_wpli_alpha,0.011,-0.064,0.086,0.767
+ADFTD_AD_FTD_HC,ssgnet_geometry,0.03,-0.056,0.116,0.492
+ADFTD_AD_FTD_HC,ssgnet_pearson,0.033,-0.05,0.117,0.426
+ADFTD_AD_FTD_HC,ssgnet_wpli_alpha,0.029,-0.061,0.12,0.519

@@ -1,0 +1,41 @@
+comparison,feature,PD_epoched_mean,PD_epoched_sd,PD_continuous_mean,PD_continuous_sd,mannwhitney_p,HC_mean,HC_sd
+PD_epoched vs PD_continuous (10-s windows),rel_delta,0.23486562,0.116479225,0.2190959,0.045425206,0.6819651,,
+PD_epoched vs PD_continuous (10-s windows),rel_theta,0.20302562,0.08901245,0.25610277,0.11801665,0.33548805,,
+PD_epoched vs PD_continuous (10-s windows),rel_alpha,0.33761093,0.16799942,0.23736425,0.08022292,0.29077786,,
+PD_epoched vs PD_continuous (10-s windows),rel_beta,0.18577783,0.072540246,0.23080468,0.09762794,0.43708253,,
+PD_epoched vs PD_continuous (10-s windows),rel_gamma,0.038720064,0.022064444,0.056632355,0.04038904,0.75026935,,
+PD_epoched vs PD_continuous (10-s windows),entropy,0.7804281,0.04294342,0.8291752,0.04476911,0.04147813,,
+PD_epoched vs PD_continuous (10-s windows),centroid,0.23104239,0.027847901,0.25523868,0.060938496,0.5532213,,
+PD_epoched vs PD_continuous (10-s windows),log_theta_alpha,-0.4349085,0.6730597,0.036643848,0.62720627,0.15050636,,
+PD_epoched vs PD_continuous (10-s windows),log_slow_fast,-0.18910451,0.6458618,-0.007260217,0.54711723,0.5532213,,
+PD_epoched vs PD_continuous (10-s windows),log_alpha_beta,0.5474541,0.8465772,0.059145093,0.6967479,0.21288516,,
+PD_epoched vs HC (10-s windows),rel_delta,0.23486562,0.116479225,,,0.1509451,0.17663774,0.059753776
+PD_epoched vs HC (10-s windows),rel_theta,0.20302562,0.08901245,,,0.012763755,0.14315593,0.050400782
+PD_epoched vs HC (10-s windows),rel_alpha,0.33761093,0.16799942,,,0.4215439,0.36891454,0.12114255
+PD_epoched vs HC (10-s windows),rel_beta,0.18577783,0.072540246,,,0.010188928,0.26348096,0.08906726
+PD_epoched vs HC (10-s windows),rel_gamma,0.038720064,0.022064444,,,0.32304892,0.047810763,0.022155546
+PD_epoched vs HC (10-s windows),entropy,0.7804281,0.04294342,,,0.01374186,0.81461513,0.048578046
+PD_epoched vs HC (10-s windows),centroid,0.23104239,0.027847901,,,0.00085739756,0.2739933,0.03559376
+PD_epoched vs HC (10-s windows),log_theta_alpha,-0.4349085,0.6730597,,,0.021120267,-0.9536727,0.5581096
+PD_epoched vs HC (10-s windows),log_slow_fast,-0.18910451,0.6458618,,,0.009439759,-0.74998975,0.46398228
+PD_epoched vs HC (10-s windows),log_alpha_beta,0.5474541,0.8465772,,,0.5185179,0.32814077,0.64082485
+PD_continuous vs HC (10-s windows),rel_delta,,,0.2190959,0.045425206,0.097465806,0.17663774,0.059753776
+PD_continuous vs HC (10-s windows),rel_theta,,,0.25610277,0.11801665,0.009544746,0.14315593,0.050400782
+PD_continuous vs HC (10-s windows),rel_alpha,,,0.23736425,0.08022292,0.01095237,0.36891454,0.12114255
+PD_continuous vs HC (10-s windows),rel_beta,,,0.23080468,0.09762794,0.7998142,0.26348096,0.08906726
+PD_continuous vs HC (10-s windows),rel_gamma,,,0.056632355,0.04038904,0.98444045,0.047810763,0.022155546
+PD_continuous vs HC (10-s windows),entropy,,,0.8291752,0.04476911,0.5443896,0.81461513,0.048578046
+PD_continuous vs HC (10-s windows),centroid,,,0.25523868,0.060938496,0.21325535,0.2739933,0.03559376
+PD_continuous vs HC (10-s windows),log_theta_alpha,,,0.036643848,0.62720627,0.00089180894,-0.9536727,0.5581096
+PD_continuous vs HC (10-s windows),log_slow_fast,,,-0.007260217,0.54711723,0.0038780286,-0.74998975,0.46398228
+PD_continuous vs HC (10-s windows),log_alpha_beta,,,0.059145093,0.6967479,0.37718737,0.32814077,0.64082485
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",rel_delta,0.26045722,0.11520936,0.20935969,0.027489688,0.4936436,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",rel_theta,0.17345102,0.06013221,0.23179108,0.086358145,0.083064,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",rel_alpha,0.33201256,0.16819881,0.2517046,0.089078255,0.4936436,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",rel_beta,0.19361164,0.063353606,0.24629469,0.09392799,0.29077786,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",rel_gamma,0.040467516,0.021748625,0.060849506,0.040490996,0.4936436,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",entropy,0.6911802,0.04072164,0.75529855,0.05884385,0.04147813,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",centroid,0.22278368,0.024630321,0.25561878,0.05812048,0.12464986,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",log_theta_alpha,-0.59835047,0.6711839,-0.09718079,0.5690481,0.15050636,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",log_slow_fast,-0.22819664,0.670839,-0.16813952,0.4609163,0.8916182,,
+"PD_epoched vs PD_continuous (1-s windows, no junctions)",log_alpha_beta,0.45627317,0.88126117,-0.0067379675,0.7791205,0.21288516,,

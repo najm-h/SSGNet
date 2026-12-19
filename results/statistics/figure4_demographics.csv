@@ -1,0 +1,10 @@
+task,model,ba,lo,hi,n
+AD_HC,demo_only,0.836,0.744,0.925,67
+AD_HC,eeg_only,0.702,0.597,0.808,67
+AD_HC,demo_plus_eegscore,0.821,0.729,0.91,67
+ADFTD_AD_HC,demo_only,0.602,0.488,0.723,65
+ADFTD_AD_HC,eeg_only,0.796,0.696,0.886,65
+ADFTD_AD_HC,demo_plus_eegscore,0.768,0.661,0.865,65
+ADFTD_AD_FTD_HC,demo_only,0.401,0.299,0.504,88
+ADFTD_AD_FTD_HC,eeg_only,0.577,0.481,0.67,88
+ADFTD_AD_FTD_HC,demo_plus_eegscore,0.559,0.459,0.664,88
